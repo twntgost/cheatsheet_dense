@@ -79,6 +79,9 @@ soffice --headless --convert-to pdf example.docx
 - [examples/ee6603_sheet.json](examples/ee6603_sheet.json)：一份真实的 6 章速查表输入（①链路预算 ~ ⑥调制与分集，13 道完整例题）
 - [examples/ee6603-demo.pdf](examples/ee6603-demo.pdf)：上述输入生成的成品（A4 横向 4 栏、双面 2 页）
 
+![A4 横向 4 栏成品预览](skills/cheatsheet_dense/assets/preview.png)
+
+
 ```bash
 python skills/cheatsheet_dense/scripts/build_sheet.py examples/ee6603_sheet.json \
     --output ee6603.docx --columns 4
