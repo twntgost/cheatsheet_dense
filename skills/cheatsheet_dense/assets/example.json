@@ -1,0 +1,73 @@
+{
+ "title": "EE6603 示例速查表",
+ "page": {
+  "orientation": "landscape",
+  "columns": 3,
+  "margins_mm": {
+   "top": 4,
+   "bottom": 4,
+   "left": 4,
+   "right": 4
+  },
+  "column_gap_mm": 1,
+  "separator": true
+ },
+ "fonts": {
+  "western": "Times New Roman",
+  "math": "Cambria Math",
+  "eastAsia": "SimSun",
+  "size": 7,
+  "line_spacing": 1.03,
+  "formula_scale": 1.02
+ },
+ "blocks": [
+  {
+   "t": "h1",
+   "text": "① dB / dBm 与链路预算 link budget"
+  },
+  {
+   "t": "p",
+   "text": "dB 为相对量；dBm 以 1 mW 为基准。0dBm=1mW、10dBm=10mW、30dBm=1W。"
+  },
+  {
+   "t": "f",
+   "text": "@@P(mW)=10^{x[dBm]/10}　dBW=dBm−30@@"
+  },
+  {
+   "t": "f",
+   "text": "==dBm+dBm 非法==：回 mW 相加 P=10log_{10}(Σ10^{xi/10})。"
+  },
+  {
+   "t": "h2",
+   "text": "例1  自由空间链路预算"
+  },
+  {
+   "t": "f",
+   "text": "题：P_{t}=23dBm、L_{f}=2dB、G_{t}=15dBi、G_{r}=0、f_{c}=2.6GHz、d=1km。"
+  },
+  {
+   "t": "f",
+   "text": "公式：EIRP=P_{t}−L_{f}+G_{t}；P_{L}=20log_{10}(4πd/λ)；λ=c/f_{c}"
+  },
+  {
+   "t": "f",
+   "text": "解：EIRP=23−2+15=36dBm=6dBW；λ=0.1154m；P_{L}=100.74dB；P_{r}=−64.74dBm。"
+  },
+  {
+   "t": "h1",
+   "text": "⑤ 衰落容量 · 注水 water-filling"
+  },
+  {
+   "t": "p",
+   "text": "注水：P_{l}=(μ−N_{0}/|h_{l}|^{2})^{+}，约束 ΣP_{l}=L·P；剔除负支路后必须重解 μ。"
+  },
+  {
+   "t": "f",
+   "text": "@@C=(1/L)Σlog_{2}(1+P_{l}|h_{l}|^{2}/N_{0})@@"
+  },
+  {
+   "t": "f",
+   "text": "例：|h_{1}|^{2}=1、|h_{2}|^{2}=0.25、|h_{3}|^{2}=0.04，N_{0}=1，P=2 ⇒ μ=12 ⇒ 剔除支路3 ⇒ μ=5.5 ⇒ P*=(4.5,1.5,0)，C=0.973。"
+  }
+ ]
+}
