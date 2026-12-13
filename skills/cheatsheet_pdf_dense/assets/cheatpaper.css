@@ -1,0 +1,71 @@
+/* cheatpaper.css — dense A4 landscape, continuous 4-column flow.
+ * Copy and adapt. The key: .page/.col are display:contents; body is the multicol container.
+ * Tune font-size, table max-width and figure size per project.
+ */
+@page { size: A4 landscape; margin: 3mm; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  margin: 0; color: #111;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+  font-size: 6.5pt; line-height: 1.1;
+  column-count: 4; column-gap: 1.8mm; column-fill: auto;
+}
+.page, .col { display: contents; }   /* let content flow continuously */
+
+h2 {
+  clear: both; font-size: 6.9pt; color: #12365c;
+  margin: 0.6mm 0 0.2mm; padding: 0 0 0 0.9mm;
+  border-left: 1.8pt solid #d98e2b;
+  break-after: avoid; break-inside: avoid;
+}
+p { margin: 0.18mm 0; text-align: justify; }
+ul, ol { margin: 0.25mm 0 0.35mm; padding-left: 2.5mm; }
+li { margin: 0.04mm 0; }
+
+/* tables: compressed, right-floating, text wraps on the left */
+table {
+  float: right; width: auto; max-width: 58%;
+  margin: 0.1mm 0 0.35mm 0.8mm;
+  border-collapse: collapse; font-size: 4.8pt;
+  break-inside: avoid;
+}
+table:has(tr > th:nth-child(3)) { max-width: 62%; }
+table:has(tr > th:nth-child(4)) { max-width: 66%; }
+th, td {
+  border: 0.25pt solid #808080; padding: 0.1mm 0.22mm;
+  vertical-align: middle; text-align: left; line-height: 1.08;
+  overflow: visible; word-break: break-word;
+}
+th { background: none; text-align: center; font-weight: 700; }
+
+/* figures: float right and wrap; multiple figures can share a row */
+figure {
+  float: right; width: 46%; max-width: 46%;
+  margin: 0 0 0.4mm 0.8mm; text-align: center;
+  break-inside: avoid;
+}
+figure img { max-width: 100%; max-height: 18mm; height: auto; }
+figcaption { font-size: 4.9pt; color: #555; margin-top: 0.05mm; }
+.figrow {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  gap: 1mm; clear: both; margin: 0.1mm 0 0.4mm;
+}
+.figrow > figure { float: none; width: auto; max-width: 100%; margin: 0; }
+
+/* formulas: never split; clear floats so they get full column width */
+.mathblock { margin: 0.3mm 0; text-align: center; break-inside: avoid; clear: both; }
+.katex { font-size: 0.94em; }
+.katex-display { font-size: 0.9em; }
+
+/* boxes / highlights */
+.box { margin: 0.3mm 0; padding: 0.25mm 0.6mm; border-left: 1.8pt solid #999; background: #f6f6f6; break-inside: avoid; font-size: 5.8pt; }
+.box.must, .box.formula { background: #ffe86b; border-color: #c9a227; font-weight: 600; }
+.box.trap { background: #fdecea; border-color: #c0392b; }
+.box.note { background: #eaf3fb; border-color: #2f6fa8; }
+.box-t { font-weight: 700; font-size: 5.8pt; margin-bottom: 0.1mm; }
+.red { color: #c0392b; font-weight: 700; }
+.hl { background: #ffe86b; padding: 0 0.25mm; }
+blockquote { margin: 0.3mm 0; padding: 0.3mm 0.6mm; background: #f2f6fa; border-left: 1.4pt solid #7a9cc6; font-size: 5.7pt; }
+blockquote p { margin: 0.02mm 0; }
+strong { color: #0f2f52; }

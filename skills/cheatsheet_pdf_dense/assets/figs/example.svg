@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" font-family="serif" font-size="13">
+<rect x="15" y="45" width="50" height="30" fill="none" stroke="#111"/><text x="20" y="42">Vg</text>
+<line x1="65" y1="60" x2="115" y2="60" stroke="#111"/>
+<rect x="115" y="52" width="38" height="16" fill="#fff" stroke="#111"/><text x="120" y="45">Q1</text>
+<line x1="153" y1="60" x2="205" y2="60" stroke="#111"/>
+<path d="M205 60 q8 -14 16 0 q8 14 16 0" fill="none" stroke="#111"/>
+<line x1="237" y1="60" x2="300" y2="60" stroke="#111"/>
+<line x1="205" y1="60" x2="205" y2="100" stroke="#111"/>
+<line x1="205" y1="100" x2="300" y2="100" stroke="#111"/>
+<line x1="300" y1="60" x2="300" y2="100" stroke="#111"/>
+<text x="250" y="55">L</text><text x="280" y="85">C</text>
+</svg>
