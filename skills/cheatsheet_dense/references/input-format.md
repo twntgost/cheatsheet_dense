@@ -7,7 +7,7 @@ UTF-8 JSON。最小结构：
   "title": "EE6603 速查表",
   "page": {
     "orientation": "landscape",
-    "columns": 3,
+    "columns": 4,
     "margins_mm": {"top": 4, "bottom": 4, "left": 4, "right": 4},
     "column_gap_mm": 1.0,
     "separator": true
@@ -59,7 +59,7 @@ UTF-8 JSON。最小结构：
 
 ```text
 python skills/cheatsheet_dense/scripts/build_sheet.py sheet.json --output sheet.docx
-  --columns 3            # 1-6，默认 3
+  --columns 4            # 1-6，默认 4
   --orientation landscape
   --font 7.0             # 基准字号 pt
   --line 1.03            # 行距倍数

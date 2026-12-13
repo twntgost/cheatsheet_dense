@@ -4,7 +4,7 @@
 
 特点：
 
-- **A4 横向、3 栏、4 mm 边距**，双面正好 2 页；可改 2/4 栏或纵向。
+- **A4 横向、4 栏、4 mm 边距**，双面正好 2 页；可改 2/4 栏或纵向。
 - 字体统一：正文 Times New Roman、公式 Cambria Math、中文 SimSun；**真上标/下标**。
 - 记号化标记：`@@...@@` 整行黄色底纹 = 必背公式；`==...==` 红字 = 易错点。
 - 内容骨架：分节 → 知识点/公式 → 完整例题（题、公式、解三步）。
@@ -37,7 +37,7 @@ skills/cheatsheet_dense/
 ```bash
 pip install python-docx
 python skills/cheatsheet_dense/scripts/build_sheet.py skills/cheatsheet_dense/assets/example.json \
-    --output example.docx --columns 3
+    --output example.docx --columns 4
 ```
 
 再用 Word 打开 `example.docx` 检查分页，导出 PDF：
@@ -67,7 +67,7 @@ soffice --headless --convert-to pdf example.docx
 | 项 | 值 |
 |---|---|
 | 纸张 | A4 横向 297×210 mm |
-| 栏数 | 3（默认），栏距 1 mm，细竖线 |
+| 栏数 | 4（默认），栏距 1 mm，细竖线 |
 | 边距 | 4 mm |
 | 字号 | 正文 7 pt，公式 7.14 pt，行距 1.03 |
 | 强调色 | 黄底 FFF59D（必背公式）、红字 C00000（易错点） |
@@ -77,18 +77,18 @@ soffice --headless --convert-to pdf example.docx
 ## 示例输出
 
 - [examples/ee6603_sheet.json](examples/ee6603_sheet.json)：一份真实的 6 章速查表输入（①链路预算 ~ ⑥调制与分集，13 道完整例题）
-- [examples/ee6603-demo.pdf](examples/ee6603-demo.pdf)：上述输入生成的成品（A4 横向 3 栏、双面 2 页）
+- [examples/ee6603-demo.pdf](examples/ee6603-demo.pdf)：上述输入生成的成品（A4 横向 4 栏、双面 2 页）
 
 ```bash
 python skills/cheatsheet_dense/scripts/build_sheet.py examples/ee6603_sheet.json \
-    --output ee6603.docx --columns 3
+    --output ee6603.docx --columns 4
 ```
 
 ## 已有 Word 换版式（字体与内容不动）
 
 ```bash
 python skills/cheatsheet_dense/scripts/relayout_docx.py old.docx \
-    --output new.docx --columns 3 --margin-mm 4
+    --output new.docx --columns 4 --margin-mm 4
 ```
 
 逐段深拷贝 `w:p`，只替换纸张方向/尺寸/页边距/栏数；字体、字号、颜色、底纹、上下标、缩进全部保留。

@@ -1,6 +1,6 @@
 ---
 name: cheatsheet_dense
-description: "把课程或复习资料排成 A4 横向多栏的高密度双面速查表（Word）。用于：考试小抄、公式速查表、课件压缩、把已有 Word 笔记重排成横向 3 栏；也用于统一字体（Times New Roman / Cambria Math）与公式排版、黄色底纹标记必背公式、红色字标易错点。"
+description: "把课程或复习资料排成 A4 横向多栏的高密度双面速查表（Word）。用于：考试小抄、公式速查表、课件压缩、把已有 Word 笔记重排成横向 4 栏；也用于统一字体（Times New Roman / Cambria Math）与公式排版、黄色底纹标记必背公式、红色字标易错点。"
 metadata:
   version: "1.0.0"
   language: "zh-CN / en"
@@ -12,7 +12,7 @@ metadata:
 
 | 用户想要 | 做法 |
 |---|---|
-| 考试可带的一张双面 A4、公式速查、知识点压缩 | 用本 skill：A4 横向 3 栏（可改 2/4 栏），双面 2 页 |
+| 考试可带的一张双面 A4、公式速查、知识点压缩 | 用本 skill：A4 横向 4 栏（可改 2/3 栏），双面 2 页 |
 | 把已有 Word/PDF 笔记换版式但保留字体与内容 | 只改页面几何（方向、栏数、页边距），逐段搬运，不动 run 属性 |
 | 逐讲问答式复习笔记 | 不要用本 skill（那是另一种单栏问答格式） |
 
@@ -33,7 +33,7 @@ python skills/cheatsheet_dense/scripts/build_sheet.py sheet.json --output sheet.
 | 项 | 默认值 | 说明 |
 |---|---|---|
 | 纸张 | A4 横向 297×210 mm | 一张纸双面正好 2 页 |
-| 栏数 | **3 栏** | 栏宽约 9.7 cm；4 栏更密但公式换行多，2 栏偏松 |
+| 栏数 | **4 栏** | 栏宽约 7.1 cm，密度最高；公式折行多时改 3 栏（栏宽约 9.7 cm） |
 | 页边距 | **4 mm** | 上下左右一致，栏距 1 mm，带细竖分隔线 |
 | 字体 | 正文 **Times New Roman**，公式 **Cambria Math**，中文 SimSun | 公式用数学字体，指数/下标是真上标 |
 | 字号 | **7 pt**，公式 7.14 pt（scale 1.02） | 7-7.5 pt 之间按内容微调 |

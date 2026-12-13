@@ -6,7 +6,7 @@ sub/superscripts, indents and spacing stay exactly as in the source. Only the
 section geometry (orientation, page size, margins, columns) is replaced.
 
 Usage:
-    python relayout_docx.py input.docx --output out.docx --columns 3 --margin-mm 4
+    python relayout_docx.py input.docx --output out.docx --columns 4 --margin-mm 4
 """
 from __future__ import annotations
 

@@ -6,7 +6,7 @@ Output: .docx (word-processor editable; formulas are real text runs)
 
 Usage:
     python build_sheet.py sheet.json --output out.docx
-    python build_sheet.py sheet.json --output out.docx --columns 3 --font 7 --line 1.03
+    python build_sheet.py sheet.json --output out.docx --columns 4 --font 7 --line 1.03
 """
 from __future__ import annotations
 
@@ -33,7 +33,7 @@ HIGHLIGHT = "FFFF00"     # 行内荧光笔（较少用）
 DEFAULT = {
     "page": {
         "orientation": "landscape",
-        "columns": 3,
+        "columns": 4,
         "margins_mm": {"top": 4, "bottom": 4, "left": 4, "right": 4},
         "column_gap_mm": 1.0,
         "separator": True,
